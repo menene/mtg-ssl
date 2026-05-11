@@ -1,0 +1,27 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Dataset e imágenes (demasiado pesado para git)
+dataset_mtg/
+scryfall_bulk.json
+
+# Features extraídos
+features/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
